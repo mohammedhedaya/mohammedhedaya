@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:02569B,50:0175C2,100:13B9FD&height=260&section=header&text=Mohammed%20Hedaya&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Senior%20Flutter%20Engineer%20%E2%80%A2%20Shipping%20apps%20to%20real%20users&descSize=20&descAlignY=62&animation=fadeIn&stroke=13B9FD&strokeWidth=1" width="100%" alt="Mohammed Hedaya"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:02569B,50:0175C2,100:13B9FD&height=260&section=header&text=Mohammed%20Hedaya&fontSize=64&fontColor=ffffff&fontAlignY=40&desc= %20Flutter%20Engineer%20%E2%80%A2%20Shipping%20apps%20to%20real%20users&descSize=20&descAlignY=62&animation=fadeIn&stroke=13B9FD&strokeWidth=1" width="100%" alt="Mohammed Hedaya"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=13B9FD&center=true&vCenter=true&width=640&lines=5+production+apps+live+on+Google+Play+%26+App+Store;VoIP+%E2%80%A2+Video+Calls+%E2%80%A2+Screen+Sharing+%E2%80%A2+Live+Chat;Clean+Architecture+%E2%80%A2+BLoC+%E2%80%A2+Tested+%26+CI%2FCD;Open+to+Senior+%2F+Lead+Mobile+roles+%F0%9F%9A%80" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=13B9FD&center=true&vCenter=true&width=640&lines=5+production+apps+live+on+Google+Play+%26+App+Store;VoIP+%E2%80%A2+Video+Calls+%E2%80%A2+Screen+Sharing+%E2%80%A2+Live+Chat;Clean+Architecture+%E2%80%A2+BLoC+%E2%80%A2+Tested+%26+CI%2FCD;Open+to+ +%2F+Lead+Mobile+roles+%F0%9F%9A%80" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open_to_Senior_%2F_Lead_Roles-4CAF50?style=flat-square&logo=rocket&logoColor=white" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Status-Open_to_ _%2F_Lead_Roles-4CAF50?style=flat-square&logo=rocket&logoColor=white" alt="Open to work"/>
   <img src="https://img.shields.io/badge/Location-Egypt_%F0%9F%87%AA%F0%9F%87%AC_%C2%B7_Remote_Friendly-0175C2?style=flat-square" alt="Location"/>
   <img src="https://komarev.com/ghpvc/?username=mohammedhedaya&style=flat-square&color=0175C2&label=Profile+Views" alt="Profile views"/>
 </p>
