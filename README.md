@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:02569B,50:0175C2,100:13B9FD&height=260&section=header&text=Mohammed%20Hedaya&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Senior%20Flutter%20Engineer%20%E2%80%A2%20Shipping%20apps%20to%20real%20users&descSize=20&descAlignY=62&animation=fadeIn&stroke=13B9FD&strokeWidth=1" width="100%" alt="Mohammed Hedaya"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:02569B,50:0175C2,100:13B9FD&height=260&section=header&text=Mohammed%20Hedaya&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Flutter%20Developer%20%E2%80%A2%20Shipping%20apps%20to%20real%20users&descSize=20&descAlignY=62&animation=fadeIn&stroke=13B9FD&strokeWidth=1" width="100%" alt="Mohammed Hedaya"/>
 </p>
 
 <p align="center">
